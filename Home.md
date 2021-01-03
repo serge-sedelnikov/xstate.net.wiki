@@ -1,0 +1,1 @@
+.NET implementation of the finite state machine framework. Powerful and asynchronous framework to build and run finite state machines in .NET.
